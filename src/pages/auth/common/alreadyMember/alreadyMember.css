@@ -1,0 +1,26 @@
+.alreadyMemberContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px; /* spacing between text and link */
+  margin-top: 1rem;
+  font-family: "Arial", sans-serif;
+}
+
+.alreadyMemberText {
+  font-size: 14px;
+  color: #444;
+}
+
+.alreadyMemberLink {
+  font-size: 14px;
+  font-weight: 600;
+  color: #000;
+  text-decoration: underline;
+  transition: color 0.2s ease-in-out;
+}
+
+.alreadyMemberLink:hover {
+  color: #000;
+  text-decoration: underline;
+}

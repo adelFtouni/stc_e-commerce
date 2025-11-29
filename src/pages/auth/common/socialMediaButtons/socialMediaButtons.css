@@ -1,0 +1,36 @@
+.social-container {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.social-btn {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+
+  /* font-size: 15px;
+  font-weight: 600; */
+  width: 2rem;
+  transition: 0.2s ease-in-out;
+  color: #fff;
+}
+
+.google { background: #000; }
+.facebook { background: #000; }
+.apple { background: #000; }
+.linkedin { background: #000; }
+
+.social-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.01);
+}
